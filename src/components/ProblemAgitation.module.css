@@ -1,0 +1,126 @@
+.section {
+  background: var(--bg-secondary);
+}
+
+.header {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 3.5rem;
+}
+
+.header h2 {
+  margin-bottom: 1rem;
+}
+
+.headerSub {
+  font-size: 1.1rem;
+}
+
+/* ── Problem Cards ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.card {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+}
+
+.cardIcon {
+  font-size: 2.2rem;
+  display: block;
+  margin-bottom: 1.2rem;
+}
+
+.card h4 {
+  color: var(--text-primary);
+  margin-bottom: 0.6rem;
+  font-size: 1.1rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* ── Bottom Statement ── */
+.bottom {
+  display: flex;
+  justify-content: center;
+}
+
+.bottomBox {
+  text-align: center;
+  max-width: 550px;
+  padding: 3rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  position: relative;
+}
+
+.bottomBox::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 20%;
+  right: 20%;
+  height: 2px;
+  background: var(--gradient-accent);
+  border-radius: 2px;
+}
+
+.bottomLead {
+  font-size: 1.15rem;
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.bottomMuted {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.bottomResult {
+  margin-bottom: 1.5rem;
+}
+
+.bottomResult p {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.3rem;
+}
+
+.bottomResult strong {
+  color: var(--text-primary);
+}
+
+.resultHighlight {
+  font-size: 1.2rem !important;
+  color: var(--text-primary) !important;
+  font-weight: 700;
+  margin-top: 0.8rem !important;
+}
+
+.bottomCta {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+@media (max-width: 968px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

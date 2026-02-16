@@ -1,0 +1,152 @@
+.section {
+  background: var(--bg-primary);
+  overflow: hidden;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+/* ── Image ── */
+.imageCol {
+  position: relative;
+}
+
+.imageContainer {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.image {
+  width: 100%;
+  height: 580px;
+  object-fit: cover;
+}
+
+.imageGlow {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(180deg, transparent, var(--bg-primary));
+}
+
+/* ── Content ── */
+.contentCol h2 {
+  margin-bottom: 2rem;
+}
+
+.storyBlock {
+  margin-bottom: 2rem;
+  padding-left: 1.5rem;
+  border-left: 2px solid var(--border-subtle);
+}
+
+.storyBlock p {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.4rem;
+}
+
+.resultBlock {
+  margin-bottom: 2rem;
+}
+
+.resultLabel {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 0.8rem;
+}
+
+.resultList {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.resultList span {
+  padding: 0.5rem 1.2rem;
+  background: rgba(255, 50, 50, 0.08);
+  border: 1px solid rgba(255, 50, 50, 0.15);
+  border-radius: 50px;
+  font-size: 0.9rem;
+  color: #ff6b6b;
+  font-weight: 500;
+}
+
+.realization {
+  margin-bottom: 2rem;
+}
+
+.realization > p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.quote {
+  padding: 1.5rem 2rem;
+  background: var(--bg-card);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  line-height: 1.7;
+  font-style: italic;
+}
+
+.quote strong {
+  color: var(--accent);
+  font-style: normal;
+}
+
+.discovery {
+  padding: 1.5rem 2rem;
+  background: var(--accent-dim);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius);
+}
+
+.discoveryBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.discovery p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 968px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .image {
+    height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .image {
+    height: 300px;
+  }
+
+  .quote {
+    padding: 1rem 1.2rem;
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,213 @@
+.section {
+  background: var(--bg-secondary);
+  position: relative;
+}
+
+.header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+
+.dna {
+  font-size: 1.5em;
+  margin-right: 0.3rem;
+}
+
+.header h2 {
+  margin-bottom: 1.5rem;
+}
+
+.headerStatements p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+}
+
+.headerHighlight {
+  color: var(--text-primary) !important;
+  font-size: 1.15rem !important;
+  margin-top: 0.5rem !important;
+}
+
+.headerHighlight strong {
+  color: var(--accent);
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.intro p {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+}
+
+.intro strong {
+  font-weight: 700;
+}
+
+/* ── Rule Cards ── */
+.rulesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.ruleCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  padding: 2.5rem 2rem;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.ruleCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-accent);
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.ruleCard:hover {
+  border-color: var(--border-accent);
+  transform: translateY(-4px);
+}
+
+.ruleCard:hover::before {
+  opacity: 1;
+}
+
+.ruleTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.ruleNumber {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 2.5rem;
+  color: var(--accent);
+  opacity: 0.3;
+  line-height: 1;
+}
+
+.ruleIcon {
+  font-size: 1.8rem;
+}
+
+.ruleTitle {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+.ruleDesc {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.ruleDivider {
+  width: 40px;
+  height: 2px;
+  background: var(--accent-dim);
+  border-radius: 1px;
+  margin-bottom: 1rem;
+}
+
+.ruleDetail {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* ── Result Box ── */
+.resultBox {
+  text-align: center;
+  padding: 3rem;
+  border-radius: var(--radius);
+  background: var(--accent-dim);
+  border: 1px solid var(--border-accent);
+  position: relative;
+}
+
+.resultText {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.resultStats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin-bottom: 1rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.statValue {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 3rem;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.statDivider {
+  width: 1px;
+  height: 60px;
+  background: var(--border-accent);
+}
+
+.resultSub {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 968px) {
+  .rulesGrid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .resultStats {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .statDivider {
+    width: 60px;
+    height: 1px;
+  }
+}

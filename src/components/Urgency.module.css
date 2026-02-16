@@ -1,0 +1,78 @@
+.section {
+  background: var(--bg-secondary);
+  position: relative;
+  overflow: hidden;
+}
+
+.bgPulse {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(57, 255, 20, 0.04) 0%, transparent 60%);
+  border-radius: 50%;
+  animation: pulse-glow 4s ease-in-out infinite;
+}
+
+.content {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.urgencyLines {
+  margin-bottom: 2rem;
+}
+
+.urgencyLine {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.8rem;
+  line-height: 1.7;
+}
+
+.urgencyLine strong {
+  color: var(--text-primary);
+}
+
+.divider {
+  width: 60px;
+  height: 2px;
+  background: var(--gradient-accent);
+  margin: 2rem auto;
+  border-radius: 1px;
+}
+
+.conclusion {
+  font-size: 1.3rem;
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.strikethrough {
+  text-decoration: line-through;
+  color: var(--text-muted);
+  text-decoration-color: #ff6b6b;
+}
+
+.conclusionHighlight {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+@media (max-width: 640px) {
+  .urgencyLine {
+    font-size: 1.05rem;
+  }
+
+  .conclusionHighlight {
+    font-size: 1.3rem;
+  }
+}
